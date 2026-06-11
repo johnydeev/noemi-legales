@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Compensa la navbar fija al saltar a anclas con scroll suave */
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-cream text-carbon font-sans antialiased;
+  }
+
+  /* Tipografía de display (serif) para títulos */
+  h1,
+  h2,
+  h3 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  /* Línea decorativa dorada fina bajo los títulos de sección (look editorial) */
+  .gold-underline::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 2px;
+    margin-top: 1.25rem;
+    background-color: theme("colors.gold.DEFAULT");
+  }
+
+  .gold-underline-center::after {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* Eyebrow: pequeño rótulo en mayúsculas con tracking amplio */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.3em] text-gold;
+  }
+}
