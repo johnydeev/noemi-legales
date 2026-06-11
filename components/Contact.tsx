@@ -331,14 +331,13 @@ export default function Contact() {
                   </span>
                   <div>
                     <p className="text-sm font-semibold text-carbon">Teléfono</p>
-                    {/* // TODO: reemplazar con el teléfono real */}
                     <a
-                      href="https://wa.me/5491100000000"
+                      href="https://wa.me/5491141709024?text=Hola%2C%20quiero%20m%C3%A1s%20info"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-carbon/65 transition-colors hover:text-gold"
                     >
-                      +54 9 11 0000 0000
+                      +54 9 11 4170 9024
                     </a>
                   </div>
                 </li>

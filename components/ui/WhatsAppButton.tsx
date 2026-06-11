@@ -1,8 +1,7 @@
 export default function WhatsAppButton() {
   return (
     <a
-      // TODO: reemplazar con el número real de WhatsApp del estudio
-      href="https://wa.me/5491100000000"
+      href="https://wa.me/5491141709024?text=Hola%2C%20quiero%20m%C3%A1s%20info"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Consultanos por WhatsApp"

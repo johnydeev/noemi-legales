@@ -5,6 +5,26 @@
 
 ---
 
+## 2026-06-11 — WhatsApp real + mensaje pre-cargado
+
+**Tipo:** `feat`
+**Estado:** ✅ Build limpio
+
+### Resumen
+Se cargó el número de WhatsApp real del estudio y un mensaje inicial pre-escrito en el chat.
+
+### Cambios
+- Número: `+54 9 11 4170 9024` → `wa.me/5491141709024`.
+- Mensaje inicial vía `?text=Hola%2C%20quiero%20m%C3%A1s%20info` ("Hola, quiero más info").
+- `components/ui/WhatsAppButton.tsx` y `components/Contact.tsx` actualizados (se quitaron los `// TODO`
+  y el placeholder `5491100000000` / `+54 9 11 0000 0000`).
+
+### Verificación
+- `npm run build` → compila sin errores.
+- Sin referencias al placeholder viejo; ambos links con número + mensaje.
+
+---
+
 ## 2026-06-11 — Redes sociales en el footer
 
 **Tipo:** `feat`
