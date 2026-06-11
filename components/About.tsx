@@ -20,7 +20,7 @@ export default function About() {
                 src="/noemi.jpg"
                 alt="Noemi, titular del estudio Noemi Legales"
                 width={1068}
-                height={972}
+                height={854}
                 className="block h-auto w-full"
                 priority
               />
